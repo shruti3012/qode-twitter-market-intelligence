@@ -1,0 +1,12 @@
+selenium
+webdriver-manager
+pandas
+numpy
+pyarrow
+scikit-learn
+matplotlib
+loguru
+tqdm
+python-dotenv
+beautifulsoup4
+lxml
